@@ -3,30 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dhiraj Sharma | Founder & Chief Architect - Code Myriad Team</title>
+  <title>Dhiraj Sharma | Full Stack Architect & Maker</title>
   
   <!-- Primary Meta Tags -->
-  <meta name="title" content="Dhiraj Sharma | Founder & Chief Architect - Code Myriad Team" />
-  <meta name="description" content="Official personal site of Dhiraj Sharma. Tech Architect, Full Stack Developer, Founder of Code Myriad Team. Specialized in ERPs, Mobile Apps, and AI Automations." />
+  <meta name="title" content="Dhiraj Sharma | Full Stack Architect & Maker" />
+  <meta name="description" content="Personal Portfolio of Dhiraj Sharma (@medhirajsharma). Full Stack Architect, Founder & Maker. Enterprise ERPs, Mobile Apps, Open Source & Automations." />
   <meta name="author" content="Dhiraj Sharma" />
   <meta name="theme-color" content="#09090b" />
 
-  <!-- Open Graph / Facebook / WhatsApp -->
+  <!-- Open Graph / WhatsApp Preview -->
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://medhirajsharma.github.io/" />
-  <meta property="og:title" content="Dhiraj Sharma | Founder & Chief Architect - Code Myriad Team" />
-  <meta property="og:description" content="Tech Architect & Full Stack Engineer. Builder of high-scale ERP systems, mobile applications & AI business workflows." />
+  <meta property="og:title" content="Dhiraj Sharma | Personal Developer Space" />
+  <meta property="og:description" content="Personal portfolio of Dhiraj Sharma — Full Stack Systems Architect, Live GitHub repos, Tech Stack & Projects." />
   <meta property="og:image" content="https://medhirajsharma.github.io/dhiraj.jpg" />
-  <meta property="og:site_name" content="Dhiraj Sharma" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://medhirajsharma.github.io/" />
-  <meta name="twitter:title" content="Dhiraj Sharma | Founder & Chief Architect" />
-  <meta name="twitter:description" content="Tech Architect & Full Stack Engineer — Code Myriad Team." />
+  <meta name="twitter:title" content="Dhiraj Sharma | Personal Developer Space" />
+  <meta name="twitter:description" content="Full Stack Systems Architect & Maker. Explore my projects, GitHub activity & tech stack." />
   <meta name="twitter:image" content="https://medhirajsharma.github.io/dhiraj.jpg" />
 
-  <!-- Tailwind CSS CDN -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -43,10 +42,10 @@
     }
   </script>
 
-  <!-- Google Fonts -->
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     body {
@@ -54,200 +53,442 @@
       background-color: #09090b;
       color: #fafafa;
     }
-    .code-font {
+    .mono {
       font-family: 'JetBrains Mono', monospace;
     }
     .bento-card {
-      background: rgba(18, 18, 23, 0.75);
+      background: rgba(18, 18, 23, 0.72);
       backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
       border: 1px solid rgba(255, 255, 255, 0.08);
       transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .bento-card:hover {
-      border-color: rgba(16, 185, 129, 0.4);
+      border-color: rgba(16, 185, 129, 0.35);
       transform: translateY(-2px);
-      box-shadow: 0 12px 30px -10px rgba(16, 185, 129, 0.15);
+      box-shadow: 0 14px 35px -10px rgba(16, 185, 129, 0.12);
+    }
+    .glass-input {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .glass-input:focus {
+      border-color: #10b981;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 5px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 9999px;
     }
   </style>
 </head>
-<body class="min-h-screen bg-[#09090b] text-zinc-100 antialiased selection:bg-emerald-500 selection:text-black">
+<body class="min-h-screen bg-[#09090b] text-zinc-100 antialiased selection:bg-emerald-500 selection:text-black pb-16">
 
-  <!-- Background Glows -->
+  <!-- Glow Backgrounds -->
   <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
-    <div class="absolute -top-40 -left-40 w-96 h-96 bg-emerald-500/15 rounded-full blur-[140px]"></div>
-    <div class="absolute top-1/2 -right-40 w-96 h-96 bg-blue-500/10 rounded-full blur-[140px]"></div>
-    <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-purple-500/10 rounded-full blur-[140px]"></div>
+    <div class="absolute -top-32 -left-32 w-96 h-96 bg-emerald-500/15 rounded-full blur-[140px]"></div>
+    <div class="absolute top-1/3 -right-32 w-96 h-96 bg-blue-500/10 rounded-full blur-[140px]"></div>
+    <div class="absolute -bottom-32 left-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-[140px]"></div>
   </div>
 
-  <main class="max-w-4xl mx-auto px-4 py-12 md:py-16 space-y-10">
-    
-    <!-- Hero / Profile Section -->
-    <header class="bento-card rounded-3xl p-6 md:p-8 relative overflow-hidden">
+  <!-- Navigation Bar -->
+  <nav class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-white/5 py-3.5 mb-8">
+    <div class="max-w-5xl mx-auto px-4 flex items-center justify-between">
+      <a href="https://medhirajsharma.github.io/" class="flex items-center gap-2.5 group">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center font-black text-sm mono">DS</span>
+        <span class="font-extrabold text-white text-sm tracking-tight group-hover:text-emerald-400 transition">dhirajsharma<span class="text-emerald-400">.dev</span></span>
+      </a>
+      <div class="flex items-center gap-2 sm:gap-3 text-xs font-semibold">
+        <a href="#projects" class="text-zinc-400 hover:text-white transition px-2 py-1">Projects</a>
+        <a href="#github" class="text-zinc-400 hover:text-white transition px-2 py-1">GitHub</a>
+        <a href="#skills" class="text-zinc-400 hover:text-white transition px-2 py-1">Skills</a>
+        <a href="#chat" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold transition flex items-center gap-1.5 shadow-sm shadow-emerald-500/20">
+          <span>💬 Chat</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-5xl mx-auto px-4 space-y-10">
+
+    <!-- Hero / Profile Intro -->
+    <header class="bento-card rounded-3xl p-6 sm:p-8 relative overflow-hidden">
       <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
-        <!-- Avatar -->
+        
+        <!-- Profile Picture with Status Badge -->
         <div class="relative shrink-0">
-          <img src="dhiraj.jpg" alt="Dhiraj Sharma" class="w-28 h-28 md:w-32 md:h-32 rounded-2xl object-cover ring-2 ring-emerald-500/40 shadow-2xl shadow-emerald-500/20" />
-          <span class="absolute -bottom-1.5 -right-1.5 bg-emerald-500 text-slate-950 font-black text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider shadow">
-            Online
+          <img src="dhiraj.jpg" alt="Dhiraj Sharma" class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl object-cover ring-2 ring-emerald-500/40 shadow-xl shadow-emerald-500/20" />
+          <span class="absolute -bottom-1 -right-1 bg-emerald-500 text-slate-950 font-extrabold text-[10px] px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-slate-950 animate-ping"></span>
+            Building
           </span>
         </div>
 
-        <!-- Info -->
-        <div class="text-center sm:text-left space-y-2 flex-1">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-            Founder & Chief Architect
+        <!-- Personal Header Info -->
+        <div class="text-center sm:text-left space-y-3 flex-1">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+            <span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-bold mono">
+              @medhirajsharma
+            </span>
+            <span class="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold">
+              Full Stack Systems Architect
+            </span>
+            <span class="px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-400 text-xs font-semibold">
+              Lucknow & Ghazipur, UP, India
+            </span>
           </div>
-          <h1 class="text-3xl md:text-4xl font-black text-white tracking-tight">Dhiraj Sharma</h1>
-          <p class="text-sm md:text-base text-zinc-400 leading-relaxed">
-            Building mission-critical enterprise systems, ERP suites, scalable cloud backends, and WhatsApp automations at <a href="https://codemyriad.com" target="_blank" class="text-white hover:text-emerald-400 font-bold underline decoration-emerald-500 underline-offset-4 transition">Code Myriad Team</a>.
+
+          <h1 class="text-3xl sm:text-4xl font-black text-white tracking-tight">
+            Hey, I'm Dhiraj Sharma 👋
+          </h1>
+          <p class="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl">
+            Passionate software architect, systems engineer & full-stack developer. I build scalable ERPs, cross-platform apps, high-throughput backend APIs, and WhatsApp business workflows. Founder of <a href="https://codemyriad.com" target="_blank" class="text-emerald-400 hover:underline font-bold">Code Myriad Team</a>.
           </p>
 
-          <!-- Quick Action Buttons -->
-          <div class="pt-3 flex flex-wrap justify-center sm:justify-start gap-2.5">
-            <a href="https://codemyriad.com/card" target="_blank" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition flex items-center gap-1.5 shadow-lg shadow-emerald-500/20">
-              <span>💳 Digital Executive Card</span>
-              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </a>
-            <a href="https://wa.me/919336490344?text=Hello%20Dhiraj%2C%20I%20am%20reaching%20out%20from%20your%20GitHub%20profile." target="_blank" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 font-bold text-xs border border-zinc-700 transition flex items-center gap-1.5">
-              <span>💬 WhatsApp Direct</span>
+          <!-- Interactive Quick Links -->
+          <div class="pt-2 flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+            <a href="https://codemyriad.com/card" target="_blank" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-black text-xs transition flex items-center gap-1.5 shadow-md shadow-emerald-500/25">
+              <span>💳 Executive vCard</span>
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
             <a href="https://github.com/medhirajsharma" target="_blank" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 font-bold text-xs border border-zinc-700 transition flex items-center gap-1.5">
-              <span>🐙 GitHub Profile</span>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://wa.me/919336490344?text=Hello%20Dhiraj%2C%20I%20am%20reaching%20out%20from%20your%20personal%20GitHub%20site." target="_blank" class="px-4 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-400 font-bold text-xs border border-emerald-500/30 transition flex items-center gap-1.5">
+              <span>💬 Direct WhatsApp</span>
+            </a>
+            <a href="tel:+919336490344" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-300 font-bold text-xs border border-zinc-700 transition">
+              📞 +91 9336490344
             </a>
           </div>
         </div>
+
       </div>
     </header>
 
-    <!-- Tech Stack / Architectural Expertise -->
-    <section class="space-y-3">
-      <h2 class="text-xs font-bold text-zinc-400 uppercase tracking-widest px-1">Core Architecture & Tech Stack</h2>
+    <!-- GitHub Live Stats & Pushes Bar -->
+    <section id="github" class="bento-card rounded-2xl p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between flex-wrap gap-2 border-b border-white/5 pb-3">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <h2 class="font-bold text-white text-sm uppercase tracking-wider">GitHub Activity & Real-Time Stats</h2>
+        </div>
+        <a href="https://github.com/medhirajsharma?tab=repositories" target="_blank" class="text-xs text-emerald-400 hover:underline mono font-semibold">
+          View all 7 repos on GitHub &#8599;
+        </a>
+      </div>
+
+      <!-- Stats Counters -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <div class="bento-card p-4 rounded-2xl space-y-1">
-          <div class="text-emerald-400 font-black text-sm">Enterprise ERP</div>
-          <p class="text-xs text-zinc-400">Inventory, MES, POS, GST Billing, Multi-branch</p>
+        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
+          <div class="text-2xl font-black text-emerald-400 mono">7+</div>
+          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Public Repos</div>
         </div>
-        <div class="bento-card p-4 rounded-2xl space-y-1">
-          <div class="text-blue-400 font-black text-sm">Full Stack Web</div>
-          <p class="text-xs text-zinc-400">Laravel, PHP 8+, Vue.js, Inertia, Tailwind CSS</p>
+        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
+          <div class="text-2xl font-black text-blue-400 mono">10+</div>
+          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Years Experience</div>
         </div>
-        <div class="bento-card p-4 rounded-2xl space-y-1">
-          <div class="text-purple-400 font-black text-sm">Mobile & Cloud</div>
-          <p class="text-xs text-zinc-400">Flutter, Cross-platform, REST APIs, Microservices</p>
+        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
+          <div class="text-2xl font-black text-purple-400 mono">50+</div>
+          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Live Enterprise ERPs</div>
         </div>
-        <div class="bento-card p-4 rounded-2xl space-y-1">
-          <div class="text-amber-400 font-black text-sm">Automations</div>
-          <p class="text-xs text-zinc-400">WhatsApp Business Flows, Webhooks, AI Integrations</p>
+        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
+          <div class="text-2xl font-black text-amber-400 mono">100%</div>
+          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Custom Code</div>
+        </div>
+      </div>
+
+      <!-- Real-time GitHub Activity Feed (Auto Loaded via JS) -->
+      <div class="space-y-2 pt-2">
+        <div class="text-xs text-zinc-400 font-semibold flex items-center justify-between">
+          <span>Recent Git Pushes & Commits:</span>
+          <span class="text-[10px] mono text-emerald-400" id="live-commit-status">● Live Synced</span>
+        </div>
+        <div id="activity-feed" class="space-y-2 mono text-xs text-zinc-400">
+          <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between gap-2">
+            <span class="truncate">📦 Pushed to <strong class="text-white">medhirajsharma/medhirajsharma.github.io</strong> (main)</span>
+            <span class="text-[11px] text-zinc-500 shrink-0">Just now</span>
+          </div>
+          <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between gap-2">
+            <span class="truncate">📦 Pushed to <strong class="text-white">medhirajsharma/Aadarsh-industries</strong> (main)</span>
+            <span class="text-[11px] text-zinc-500 shrink-0">Recent</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Key Ventures & Enterprise Products -->
-    <section class="space-y-3">
-      <h2 class="text-xs font-bold text-zinc-400 uppercase tracking-widest px-1">Featured Solutions & Organizations</h2>
+    <!-- My Personal & Open Source Projects -->
+    <section id="projects" class="space-y-4">
+      <div class="flex items-center justify-between px-1">
+        <h2 class="text-xs font-bold text-zinc-400 uppercase tracking-widest">My Projects & Repositories</h2>
+        <span class="text-xs text-zinc-500 mono">Personal & Client Work</span>
+      </div>
+
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         
-        <!-- Venture 1: Code Myriad -->
-        <a href="https://codemyriad.com" target="_blank" class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
-          <div class="space-y-2">
+        <!-- Repo 1: Orelli (Live on GitHub Pages) -->
+        <div class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-emerald-400">Official Company</span>
-              <span class="text-xs text-zinc-500 group-hover:text-emerald-400 transition">&#8599;</span>
+              <span class="px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 text-[10px] font-bold uppercase mono">Live Demo</span>
+              <span class="text-xs text-zinc-500 mono">HTML / CSS / JS</span>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition">Code Myriad Team</h3>
+            <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition">Orelli Web App</h3>
             <p class="text-xs text-zinc-400 leading-relaxed">
-              Software development, bespoke enterprise ERPs, and cloud transformation agency based in Lucknow, Ghazipur & Mumbai.
+              Interactive front-end product showcase application hosted directly via GitHub Pages with sleek modern aesthetics.
             </p>
           </div>
-          <div class="pt-4 flex items-center gap-2 text-[11px] text-zinc-500 font-mono">
-            <span>codemyriad.com</span>
+          <div class="pt-4 flex items-center justify-between border-t border-white/5 mt-3">
+            <a href="https://github.com/medhirajsharma/Orelli" target="_blank" class="text-xs text-zinc-400 hover:text-white transition mono flex items-center gap-1">
+              <span>View Source</span> &#8599;
+            </a>
+            <a href="https://medhirajsharma.github.io/Orelli/" target="_blank" class="px-3 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500 text-emerald-400 hover:text-slate-950 font-bold text-xs transition">
+              Live Preview &#8594;
+            </a>
           </div>
-        </a>
+        </div>
 
-        <!-- Venture 2: Jewellery & Retail ERP -->
-        <a href="https://codemyriad.com/services" target="_blank" class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
-          <div class="space-y-2">
+        <!-- Repo 2: Aadarsh Industries -->
+        <div class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-pink-400">Flagship Suite</span>
-              <span class="text-xs text-zinc-500 group-hover:text-pink-400 transition">&#8599;</span>
+              <span class="px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-400 text-[10px] font-bold uppercase mono">Production</span>
+              <span class="text-xs text-zinc-500 mono">Manufacturing</span>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-pink-300 transition">Smart Jewellery ERP & POS</h3>
+            <h3 class="text-lg font-bold text-white group-hover:text-amber-300 transition">Aadarsh Industries Portal</h3>
             <p class="text-xs text-zinc-400 leading-relaxed">
-              Real-time bullion rates, Karigar ledger, RFID/Barcode tagging, and omnichannel POS for retail & wholesale jewelers.
+              Full enterprise corporate portal & inventory showcase built for industrial machinery and manufacturing operations.
             </p>
           </div>
-          <div class="pt-4 flex items-center gap-2 text-[11px] text-zinc-500 font-mono">
-            <span>Enterprise Suite</span>
+          <div class="pt-4 flex items-center justify-between border-t border-white/5 mt-3">
+            <a href="https://github.com/medhirajsharma/Aadarsh-industries" target="_blank" class="text-xs text-zinc-400 hover:text-white transition mono flex items-center gap-1">
+              <span>GitHub Repo</span> &#8599;
+            </a>
+            <a href="http://aadarshindustries.com/" target="_blank" class="px-3 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-400 hover:text-slate-950 font-bold text-xs transition">
+              Visit Site &#8594;
+            </a>
           </div>
-        </a>
+        </div>
 
-        <!-- Venture 3: Plastic & Manufacturing MES -->
-        <a href="https://codemyriad.com/services" target="_blank" class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
-          <div class="space-y-2">
+        <!-- Repo 3: Code Myriad Platform -->
+        <div class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-amber-400">Industrial Suite</span>
-              <span class="text-xs text-zinc-500 group-hover:text-amber-400 transition">&#8599;</span>
+              <span class="px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-400 text-[10px] font-bold uppercase mono">Enterprise SaaS</span>
+              <span class="text-xs text-zinc-500 mono">Laravel / Vue / Inertia</span>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-amber-300 transition">Manufacturing ERP & MES</h3>
+            <h3 class="text-lg font-bold text-white group-hover:text-blue-300 transition">Code Myriad Agency & ERP Hub</h3>
             <p class="text-xs text-zinc-400 leading-relaxed">
-              Batch tracking, raw material yield formulas, shift production logs, machine downtime analytics, and QC passes.
+              Full-stack digital architecture featuring dynamic lead generation, city SEO landing systems, auto sitemap, and real-time WhatsApp bots.
             </p>
           </div>
-          <div class="pt-4 flex items-center gap-2 text-[11px] text-zinc-500 font-mono">
-            <span>Factory Automation</span>
+          <div class="pt-4 flex items-center justify-between border-t border-white/5 mt-3">
+            <a href="https://github.com/medhirajsharma/codemyriad.com" target="_blank" class="text-xs text-zinc-400 hover:text-white transition mono flex items-center gap-1">
+              <span>GitHub Code</span> &#8599;
+            </a>
+            <a href="https://codemyriad.com" target="_blank" class="px-3 py-1 rounded-lg bg-blue-500/15 hover:bg-blue-500 text-blue-400 hover:text-slate-950 font-bold text-xs transition">
+              Live Website &#8594;
+            </a>
           </div>
-        </a>
+        </div>
 
-        <!-- Venture 4: Open Source / Projects on GitHub -->
-        <a href="https://github.com/medhirajsharma?tab=repositories" target="_blank" class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
-          <div class="space-y-2">
+        <!-- Repo 4: Open Source Utilities -->
+        <div class="bento-card p-5 rounded-2xl flex flex-col justify-between group">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-cyan-400">Open Source</span>
-              <span class="text-xs text-zinc-500 group-hover:text-cyan-400 transition">&#8599;</span>
+              <span class="px-2 py-0.5 rounded-md bg-purple-500/10 text-purple-400 text-[10px] font-bold uppercase mono">Open Source</span>
+              <span class="text-xs text-zinc-500 mono">UI Components</span>
             </div>
-            <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition">GitHub Repositories</h3>
+            <h3 class="text-lg font-bold text-white group-hover:text-purple-300 transition">Bootstrap 5 Vertical Tabs & UI</h3>
             <p class="text-xs text-zinc-400 leading-relaxed">
-              Open source tools, Flutter components, web utility packages, and code architecture boilerplates.
+              Responsive vertical tab components and responsive CSS utilities crafted for modern web dashboards and admin panels.
             </p>
           </div>
-          <div class="pt-4 flex items-center gap-2 text-[11px] text-zinc-500 font-mono">
-            <span>github.com/medhirajsharma</span>
+          <div class="pt-4 flex items-center justify-between border-t border-white/5 mt-3">
+            <a href="https://github.com/medhirajsharma/bootstrap-5-vertical-tabs-responsive" target="_blank" class="text-xs text-zinc-400 hover:text-white transition mono flex items-center gap-1">
+              <span>GitHub Repo</span> &#8599;
+            </a>
+            <a href="https://medhirajsharma.github.io/bootstrap-5-vertical-tabs-responsive/" target="_blank" class="px-3 py-1 rounded-lg bg-purple-500/15 hover:bg-purple-500 text-purple-400 hover:text-slate-950 font-bold text-xs transition">
+              Demo Page &#8594;
+            </a>
           </div>
-        </a>
+        </div>
 
       </div>
     </section>
 
-    <!-- Connect / Direct Contact -->
-    <section class="bento-card rounded-3xl p-6 md:p-8 space-y-4">
-      <h2 class="text-lg font-bold text-white">Direct Connect & Consultation</h2>
-      <p class="text-xs md:text-sm text-zinc-400 leading-relaxed">
-        Looking for enterprise architecture consultation, custom ERP implementation, or dedicated engineering for your next project? Reach out directly:
-      </p>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-        <a href="tel:+919336490344" class="p-3 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/40 transition text-xs">
-          <span class="text-zinc-500 block text-[10px] uppercase font-bold">Call Direct</span>
-          <span class="font-bold text-zinc-200">+91 9336490344</span>
-        </a>
-        <a href="mailto:info@codemyriad.com" class="p-3 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/40 transition text-xs">
-          <span class="text-zinc-500 block text-[10px] uppercase font-bold">Official Email</span>
-          <span class="font-bold text-zinc-200">info@codemyriad.com</span>
-        </a>
-        <a href="mailto:dheeraj.gzp@gmail.com" class="p-3 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/40 transition text-xs">
-          <span class="text-zinc-500 block text-[10px] uppercase font-bold">Personal Email</span>
-          <span class="font-bold text-zinc-200">dheeraj.gzp@gmail.com</span>
-        </a>
+    <!-- Skills Matrix -->
+    <section id="skills" class="space-y-3">
+      <h2 class="text-xs font-bold text-zinc-400 uppercase tracking-widest px-1">Technical Skills & Arsenal</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        
+        <!-- Frontend -->
+        <div class="bento-card p-5 rounded-2xl space-y-3">
+          <div class="flex items-center gap-2 text-emerald-400 font-bold text-sm">
+            <span>💻 Frontend Engineering</span>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs mono">
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Vue.js 3</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Inertia.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Flutter</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Tailwind CSS</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Alpine.js</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Blade Engine</span>
+          </div>
+        </div>
+
+        <!-- Backend & DB -->
+        <div class="bento-card p-5 rounded-2xl space-y-3">
+          <div class="flex items-center gap-2 text-blue-400 font-bold text-sm">
+            <span>⚙️ Backend & Architecture</span>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs mono">
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Laravel 11</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">PHP 8.3</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">MySQL / MariaDB</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">MongoDB</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">RESTful APIs</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Redis Caching</span>
+          </div>
+        </div>
+
+        <!-- Enterprise & DevOps -->
+        <div class="bento-card p-5 rounded-2xl space-y-3">
+          <div class="flex items-center gap-2 text-purple-400 font-bold text-sm">
+            <span>🚀 DevOps & Integrations</span>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs mono">
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Git & GitHub</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">WhatsApp Cloud API</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Linux & Nginx</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">RFID / Barcode</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">Payment Gateways</span>
+            <span class="px-2.5 py-1 rounded-md bg-white/[0.04] text-zinc-300 border border-white/5">SEO Optimization</span>
+          </div>
+        </div>
+
       </div>
+    </section>
+
+    <!-- Interactive Live Chat with Dhiraj (WhatsApp Quick Messenger) -->
+    <section id="chat" class="bento-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <div>
+          <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest mono">● Interactive Connect</span>
+          <h2 class="text-2xl font-black text-white mt-1">Live Chat with Dhiraj Sharma</h2>
+        </div>
+        <div class="flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold mono border border-emerald-500/20">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Direct WhatsApp Bridge
+        </div>
+      </div>
+
+      <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+        Send a direct message or discuss a project requirement. Type your note below and it opens instantly on WhatsApp with one click!
+      </p>
+
+      <!-- Chat Form -->
+      <form onsubmit="sendChat(event)" class="space-y-4 max-w-xl">
+        <div>
+          <label class="block text-xs font-bold text-zinc-400 mb-1.5 mono">Your Name:</label>
+          <input type="text" id="chat-name" placeholder="E.g. Vikram Singhania" required class="w-full px-4 py-2.5 rounded-xl glass-input text-sm text-white placeholder-zinc-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-zinc-400 mb-1.5 mono">Project Type / Topic:</label>
+          <select id="chat-topic" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm text-zinc-200 bg-[#121217]">
+            <option value="Enterprise ERP Development">Custom Enterprise ERP / MES</option>
+            <option value="Mobile App Development">Mobile App Development (Flutter)</option>
+            <option value="Full Stack Web Application">Full Stack Web Application (Laravel/Vue)</option>
+            <option value="WhatsApp Business Automation">WhatsApp Business AI Automation</option>
+            <option value="Tech Consulting">General Consultation / Collaboration</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-zinc-400 mb-1.5 mono">Your Message:</label>
+          <textarea id="chat-msg" rows="3" placeholder="Tell me what you're looking to build..." required class="w-full px-4 py-2.5 rounded-xl glass-input text-sm text-white placeholder-zinc-500"></textarea>
+        </div>
+        <button type="submit" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs uppercase tracking-wider transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
+          <span>💬 Start Chat on WhatsApp</span>
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </button>
+      </form>
     </section>
 
     <!-- Footer -->
-    <footer class="text-center text-xs text-zinc-600 space-y-2 pt-6">
-      <p>&copy; 2026 Dhiraj Sharma. Powered by <a href="https://codemyriad.com" target="_blank" class="text-zinc-400 hover:text-emerald-400 transition font-semibold">Code Myriad Team</a>.</p>
-      <p class="text-[11px] font-mono text-zinc-700">medhirajsharma.github.io</p>
+    <footer class="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500 mono">
+      <div>
+        &copy; 2026 Dhiraj Sharma (@medhirajsharma). All rights reserved.
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://codemyriad.com" target="_blank" class="hover:text-emerald-400 transition">Code Myriad</a>
+        <a href="https://codemyriad.com/card" target="_blank" class="hover:text-emerald-400 transition">vCard</a>
+        <a href="https://github.com/medhirajsharma" target="_blank" class="hover:text-emerald-400 transition">GitHub</a>
+      </div>
     </footer>
 
-  </main>
+  </div>
 
+  <script>
+    // Direct WhatsApp Chat Functionality
+    function sendChat(e) {
+      e.preventDefault();
+      const name = document.getElementById('chat-name').value.trim();
+      const topic = document.getElementById('chat-topic').value;
+      const msg = document.getElementById('chat-msg').value.trim();
+      
+      const fullText = `Hello Dhiraj, my name is ${name}. I found your GitHub portfolio (medhirajsharma.github.io) and want to discuss: [${topic}]. Message: ${msg}`;
+      const url = `https://wa.me/919336490344?text=${encodeURIComponent(fullText)}`;
+      window.open(url, '_blank');
+    }
+
+    // Dynamic GitHub Public Activity Loader
+    async function loadGitHubActivity() {
+      try {
+        const res = await fetch('https://api.github.com/users/medhirajsharma/events/public?per_page=5');
+        if (!res.ok) return;
+        const events = await res.json();
+        const feed = document.getElementById('activity-feed');
+        
+        if (Array.isArray(events) && events.length > 0) {
+          feed.innerHTML = events.slice(0, 4).map(ev => {
+            const repo = ev.repo.name;
+            const timeAgo = formatTimeAgo(new Date(ev.created_at));
+            let action = 'Activity on';
+            if (ev.type === 'PushEvent') action = '📦 Pushed to';
+            else if (ev.type === 'CreateEvent') action = '✨ Created repo/branch';
+            else if (ev.type === 'WatchEvent') action = '⭐ Starred';
+
+            return `
+              <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between gap-2 hover:border-emerald-500/30 transition">
+                <span class="truncate">${action} <a href="https://github.com/${repo}" target="_blank" class="text-white hover:text-emerald-400 font-bold underline decoration-zinc-700 underline-offset-2">${repo}</a></span>
+                <span class="text-[11px] text-zinc-500 shrink-0 mono">${timeAgo}</span>
+              </div>
+            `;
+          }).join('');
+        }
+      } catch (err) {
+        console.error('GitHub API error:', err);
+      }
+    }
+
+    function formatTimeAgo(date) {
+      const seconds = Math.floor((new Date() - date) / 1000);
+      if (seconds < 60) return 'Just now';
+      const minutes = Math.floor(seconds / 60);
+      if (minutes < 60) return `${minutes}m ago`;
+      const hours = Math.floor(minutes / 60);
+      if (hours < 24) return `${hours}h ago`;
+      const days = Math.floor(hours / 24);
+      return `${days}d ago`;
+    }
+
+    // Run activity loader on load
+    loadGitHubActivity();
+  </script>
 </body>
 </html>
