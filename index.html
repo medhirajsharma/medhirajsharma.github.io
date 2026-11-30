@@ -175,85 +175,64 @@
       </div>
     </header>
 
-    <!-- GitHub Live Stats & Pushes Bar -->
-    <section id="github" class="bento-card rounded-2xl p-5 sm:p-6 space-y-4">
-      <div class="flex items-center justify-between flex-wrap gap-2 border-b border-white/5 pb-3">
+    <!-- GitHub Live Stats & Open Source Highlight (Compact & Minimal) -->
+    <section id="github" class="bento-card rounded-2xl p-4 sm:p-5 space-y-3.5">
+      <div class="flex items-center justify-between flex-wrap gap-2">
         <div class="flex items-center gap-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          <h2 class="font-bold text-white text-sm uppercase tracking-wider">GitHub Activity & Real-Time Stats</h2>
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <h2 class="font-bold text-white text-xs uppercase tracking-wider mono">GitHub Contributions & Activity</h2>
         </div>
-        <a href="https://github.com/medhirajsharma?tab=repositories" target="_blank" class="text-xs text-emerald-400 hover:underline mono font-semibold">
-          View all 7 repos on GitHub &#8599;
-        </a>
-      </div>
-
-      <!-- Stats Counters -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
-          <div class="text-2xl font-black text-emerald-400 mono">4,610+</div>
-          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Contributions (Year)</div>
-        </div>
-        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
-          <div class="text-2xl font-black text-blue-400 mono">10+</div>
-          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Years Experience</div>
-        </div>
-        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
-          <div class="text-2xl font-black text-purple-400 mono">50+</div>
-          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Live Enterprise ERPs</div>
-        </div>
-        <div class="p-3 rounded-xl bg-white/[0.02] border border-white/5 text-center">
-          <div class="text-2xl font-black text-amber-400 mono">7+</div>
-          <div class="text-[11px] text-zinc-400 uppercase font-semibold">Public Repos</div>
+        <div class="flex items-center gap-3 text-xs mono">
+          <span class="text-emerald-400 font-bold">4,610+ commits (past year)</span>
+          <span class="text-zinc-600">|</span>
+          <a href="https://github.com/medhirajsharma" target="_blank" class="text-zinc-400 hover:text-white transition">
+            @medhirajsharma &#8599;
+          </a>
         </div>
       </div>
 
-      <!-- Real GitHub Contribution Activity Heatmap Graph -->
-      <div class="space-y-3 pt-2">
-        <div class="flex items-center justify-between flex-wrap gap-2">
-          <div class="flex items-center gap-2">
-            <span class="text-xs text-white font-bold">4,610 contributions in the last year</span>
-          </div>
-          <span class="text-[10px] mono text-emerald-400 flex items-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-            Live Contribution Matrix
-          </span>
+      <!-- Compact Contribution Heatmap (Sober, Clean Dark Frame) -->
+      <div class="p-3 sm:p-4 rounded-xl bg-zinc-950/60 border border-white/5 overflow-x-auto">
+        <div class="min-w-[660px]">
+          <img 
+            src="https://ghchart.rshah.org/10b981/medhirajsharma" 
+            alt="Dhiraj Sharma GitHub Contributions Graph" 
+            class="w-full h-auto opacity-90 hover:opacity-100 transition"
+            loading="lazy"
+          />
         </div>
-
-        <!-- Heatmap Container (Responsive horizontal scroll on mobile) -->
-        <div class="p-4 sm:p-5 rounded-2xl bg-zinc-950/80 border border-white/10 overflow-x-auto shadow-inner">
-          <div class="min-w-[680px]">
-            <img 
-              src="https://ghchart.rshah.org/40c463/medhirajsharma" 
-              alt="Dhiraj Sharma GitHub Contributions Graph" 
-              class="w-full h-auto filter contrast-125"
-              loading="lazy"
-            />
-          </div>
-          <div class="flex items-center justify-between text-[11px] text-zinc-500 pt-3 border-t border-white/5 mt-3 mono">
-            <a href="https://github.com/medhirajsharma" target="_blank" class="hover:text-emerald-400 transition flex items-center gap-1">
-              <span>github.com/medhirajsharma</span> &#8599;
-            </a>
-            <div class="flex items-center gap-1.5">
-              <span>Less</span>
-              <span class="w-2.5 h-2.5 rounded-sm bg-[#161b22] border border-white/10 inline-block"></span>
-              <span class="w-2.5 h-2.5 rounded-sm bg-[#0e4429] inline-block"></span>
-              <span class="w-2.5 h-2.5 rounded-sm bg-[#006d32] inline-block"></span>
-              <span class="w-2.5 h-2.5 rounded-sm bg-[#26a641] inline-block"></span>
-              <span class="w-2.5 h-2.5 rounded-sm bg-[#39d353] inline-block"></span>
-              <span>More</span>
-            </div>
+        <div class="flex items-center justify-between text-[10px] text-zinc-500 pt-2.5 border-t border-white/5 mt-2 mono">
+          <span>Active Commit Frequency (Dec — Nov)</span>
+          <div class="flex items-center gap-1">
+            <span>Less</span>
+            <span class="w-2 h-2 rounded-sm bg-[#161b22] inline-block"></span>
+            <span class="w-2 h-2 rounded-sm bg-[#0e4429] inline-block"></span>
+            <span class="w-2 h-2 rounded-sm bg-[#006d32] inline-block"></span>
+            <span class="w-2 h-2 rounded-sm bg-[#26a641] inline-block"></span>
+            <span class="w-2 h-2 rounded-sm bg-[#10b981] inline-block"></span>
+            <span>More</span>
           </div>
         </div>
       </div>
 
-      <!-- GitHub Cards (Streak & Top Languages) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
-        <a href="https://github.com/medhirajsharma" target="_blank" class="block rounded-xl overflow-hidden border border-white/5 bg-zinc-950/40 hover:border-emerald-500/30 transition p-2">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=medhirajsharma&layout=compact&theme=dark&bg_color=09090b&border_color=27272a&title_color=34d399&text_color=a1a1aa" alt="Most Used Languages" class="w-full h-auto" loading="lazy" />
-        </a>
-        <a href="https://github.com/medhirajsharma" target="_blank" class="block rounded-xl overflow-hidden border border-white/5 bg-zinc-950/40 hover:border-emerald-500/30 transition p-2">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=medhirajsharma&theme=dark&background=09090b&border=27272a&stroke=27272a&ring=10b981&fire=10b981&currStreakLabel=10b981" alt="GitHub Streak Stats" class="w-full h-auto" loading="lazy" />
-        </a>
+      <!-- Quick Metrics Strip (Single Compact Line) -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 text-center mono">
+        <div class="py-2 px-3 rounded-lg bg-white/[0.02] border border-white/5">
+          <div class="text-base font-black text-emerald-400">4,610+</div>
+          <div class="text-[10px] text-zinc-400">Year Contributions</div>
+        </div>
+        <div class="py-2 px-3 rounded-lg bg-white/[0.02] border border-white/5">
+          <div class="text-base font-black text-blue-400">10+ Yrs</div>
+          <div class="text-[10px] text-zinc-400">Architecture Exp</div>
+        </div>
+        <div class="py-2 px-3 rounded-lg bg-white/[0.02] border border-white/5">
+          <div class="text-base font-black text-purple-400">50+</div>
+          <div class="text-[10px] text-zinc-400">Production ERPs</div>
+        </div>
+        <div class="py-2 px-3 rounded-lg bg-white/[0.02] border border-white/5">
+          <div class="text-base font-black text-amber-400">7+</div>
+          <div class="text-[10px] text-zinc-400">Public Repos</div>
+        </div>
       </div>
     </section>
 
